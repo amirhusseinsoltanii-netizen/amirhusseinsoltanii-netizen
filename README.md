@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi, I'm Amir Hossein 👋
 
-<!--
-**amirhusseinsoltanii-netizen/amirhusseinsoltanii-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Frontend Developer | React & Next.js
 
-Here are some ideas to get you started:
+I'm a Frontend Developer with practical experience building and improving responsive web interfaces using modern frontend technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy creating clean, user-friendly interfaces, writing maintainable code, and continuously improving my development skills.
+
+---
+
+### 💻 Tech Stack
+
+- **Languages:** JavaScript, TypeScript, HTML5, CSS3
+- **Frontend:** React.js, Next.js
+- **Styling:** Tailwind CSS
+- **Tools:** Git, GitHub, VS Code
+- **Concepts:** Responsive Design, React Hooks, REST APIs
+
+---
+
+### 💼 Experience
+
+**Frontend Developer — Caspian Oxin**
+
+**Project: Nadrix**
+
+- Contributed to frontend development as part of a development team.
+- Developed responsive profile forms with conditional rendering.
+- Implemented dashboard navigation and active-route detection.
+- Built interactive customer support interfaces and modal components.
+- Worked with React, Next.js, TypeScript, and Tailwind CSS.
+
+[View Nadrix Project Documentation](https://github.com/amirhusseinsoltanii-netizen/Nadrix)
+
+---
+
+### 🚀 Projects
+
+**Nadrix — Professional Experience**
+
+Frontend contributions to a team-developed web application.
+
+**Project Clothes — Personal Project**
+
+A frontend e-commerce project built with JavaScript and React.
+
+[View Project Clothes](https://github.com/amirhusseinsoltanii-netizen/project-clothes)
+
+---
+
+### 📫 Contact
+
+- **GitHub:** [@amirhusseinsoltanii-netizen](https://github.com/amirhusseinsoltanii-netizen)
+
+---
+
+*Always learning, building, and improving.*
