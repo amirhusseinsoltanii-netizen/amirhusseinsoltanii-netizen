@@ -61,3 +61,9 @@ A frontend e-commerce project built with JavaScript and React.
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,git,github,vscode" />
 </p>
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amirhusseinsoltanii-netizen&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amirhusseinsoltanii-netizen&layout=compact&theme=tokyonight)
