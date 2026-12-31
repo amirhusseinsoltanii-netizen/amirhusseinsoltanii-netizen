@@ -67,3 +67,10 @@ A frontend e-commerce project built with JavaScript and React.
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amirhusseinsoltanii-netizen&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amirhusseinsoltanii-netizen&layout=compact&theme=tokyonight)
+
+
+## 📫 Connect with Me
+
+- GitHub: [@amirhusseinsoltanii-netizen](https://github.com/amirhusseinsoltanii-netizen)
+- Email: [Your Email](mailto:YOUR_EMAIL@example.com)
+- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
