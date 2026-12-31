@@ -1,6 +1,6 @@
 # Hi, I'm Amir Hossein 👋
 
-### Junior Frontend Developer | React & Next.js
+### Frontend Developer | React & Next.js
 
 I'm a Frontend Developer with practical experience building and improving responsive web interfaces using modern frontend technologies.
 
