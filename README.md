@@ -55,3 +55,9 @@ A frontend e-commerce project built with JavaScript and React.
 ---
 
 *Always learning, building, and improving.*
+
+## 🛠️ Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,git,github,vscode" />
+</p>
