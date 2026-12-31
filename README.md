@@ -72,5 +72,5 @@ A frontend e-commerce project built with JavaScript and React.
 ## 📫 Connect with Me
 
 - GitHub: [@amirhusseinsoltanii-netizen](https://github.com/amirhusseinsoltanii-netizen)
-- Email: [Your Email](mailto:YOUR_EMAIL@example.com)
-- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+- Email: amir.hussein.soltanii@gmail.com
+
